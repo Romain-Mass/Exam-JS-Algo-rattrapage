@@ -1,7 +1,8 @@
 function compteARembours(n) {
   let compte = [];
   let compteARembour = n;
-  compte.push(n);
+
+  compte.push(compteARembour);
 
   return compte;
 }
