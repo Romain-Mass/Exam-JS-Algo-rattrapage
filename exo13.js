@@ -1,8 +1,14 @@
 function compteARembours(n) {
-  let compte = [];
-  let compteARembour = n;
+  const compte = [];
+  let timer = n;
 
-  compte.push(compteARembour);
+  for (let i = 0; i < timer.length; i--) {
+    if (timer <= n && timer >= 0) {
+      //   compte.push(n);
+      timer--;
+      console.log(timer);
+    }
+  }
 
   return compte;
 }
